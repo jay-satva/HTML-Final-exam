@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <style>
+        body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        td, th{
+            padding: 8px;
+            border: 1px solid blue;
+        }
+        th{
+            color: red;
+        }
+        .invoice td, .invoice th{
+            width: 25%;
+        }
+        table{
+            width: 70%;
+            margin-top: 10px; border: 1px solid blue;
+        }
+        /* .timetable td{
+            width: 16%;
+        } */
+    </style>
+</head>
+<body style="display: flex; flex-direction: column; align-items: center;">
+    <h3>Invoice</h3>
+    <table class="invoice" style="border-collapse: collapse; text-align: left">
+        <tr style="background-color: gainsboro;">
+            <th>Item/Desc</th>
+            <th>Qty.</th>
+            <th>@</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Paperclips (Box)</td>
+            <td>100</td>
+            <td>10</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Paper (Case)</td>
+            <td>1.15</td>
+            <td>45.99</td>
+            <td>17.99</td>
+        </tr>
+        <tr>
+            <td>Wasterpaper <br> Baskets</td>
+            <td>115.00</td>
+            <td>459.0</td>
+            <td>35.98</td>
+        </tr>
+        <tr>
+            <th style="background-color: gainsboro;" colspan="3">Subtotal</th>
+            <td>610.88</td>
+        </tr>
+        <tr>
+            <th style="background-color: gainsboro;" colspan="2">Tax</th>
+            <td>7%</td>
+            <td>42.76</td>
+        </tr>
+        <tr>
+            <th style="background-color: gainsboro;" colspan="3">total</th>
+            <td>653.64</td>
+        </tr>
+    </table> <br>
+    <h3>Ian's Timetable</h3>
+    <table class="timetable">
+        <tr>
+            <td></td>
+            <td></td>
+            <td colspan="3">Morning</td>
+            <td>Lunch</td>
+            <td colspan="4">Afternoon</td>
+            <td colspan="3">Evening</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td></td>
+            <td></td>
+            <td>9-10 <br> AM</td>
+            <td>10-11 <br> AM</td>
+            <td>11-12 <br> AM</td>
+            <td>1-2 <br> AM</td>
+            <td>2-3 <br> AM</td>
+            <td>3-4 <br> AM</td>
+            <td>4-5 <br> AM</td>
+            <td>5-6 <br> AM</td>
+            <td>6- <br>7 <br> P <br> M</td>
+            <td>7- <br>8 <br> P <br> M</td>
+            <td>8- <br>9 <br> P <br> M</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td rowspan="2">Work</td>
+            <td>Monday</td>
+            <td colspan="3">Development Meeting</td>
+            <td></td>
+            <td colspan="3">Client Meeting</td>
+            <td>Commute</td>
+            <td colspan="3">Free</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td>Tuesday</td>
+            <td colspan="3">In office</td>
+            <td></td>
+            <td colspan="7">In office</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td rowspan="2">Lecture</td>
+            <td>Wednesday</td>
+            <td colspan="3">CSC205</td>
+            <td></td>
+            <td colspan="7">Preparation</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td>Thursday</td>
+            <td colspan="3">MAM200</td>
+            <td></td>
+            <td colspan="3">Tutorials for MAM200</td>
+            <td colspan="4">Free</td>
+        </tr>
+        <tr style="text-align: center;">
+            <td rowspan="2">Lecture</td>
+            <td>Friday</td>
+            <td colspan="3">Research</td>
+            <td></td>
+            <td colspan="7">Research</td>
+        </tr>
+    </table>
+</body>
+</html>
