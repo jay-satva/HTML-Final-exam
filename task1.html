@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+</head>
+<body>
+    <div style="font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; text-align: right; color: brown;"><u><b>Student Registration Form</b></u></div>  
+    <form action="">
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">First Name: </div>
+            <div>
+                <input type="text" style="padding: 6px; width: 80%;" placeholder="Enter your first name" required autofocus>
+            </div>
+        </div>  
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Last Name: </div>
+            <div>
+                <input type="text" style="padding: 6px; width: 80%;" placeholder="Enter your last name" required>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Email: </div>
+            <div>
+                <input type="text" style="padding: 6px; width: 80%;" placeholder="it should contain @" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9-]+\.[a-zA-Z]{2,}$" required>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Mobile: </div>
+            <div>
+                <input type="number" style="padding: 6px; width: 80%;" placeholder="only 10 digits allowed" pattern="\d{10}" required>
+            </div>
+        </div>  
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 200px;">
+            <div style="padding: 6px;">Gender: </div>
+            <div style="padding: 6px;">   
+                <input type="radio" name="Gender" style="width: 10%;" required>Male
+                <input type="radio" name="Gender" style="width: 10%;" required>Female
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Date of Birth: </div>
+            <div>
+                <input type="date" style="padding: 6px; width: 80%;" required>
+            </div>
+        </div>  
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Address: </div>
+            <div>
+                <!-- <input type="date" style="padding: 6px; width: 80%;" required> -->
+                <textarea name="" id="" cols="133" rows="7"></textarea>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">City: </div>
+            <div>
+                <input type="text" style="padding: 6px; width: 80%;" required>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Area PIN: </div>
+            <div>
+                <input type="number" style="padding: 6px; width: 80%;" pattern="\d{6}" required>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">State: </div>
+            <div>
+                <input type="text" style="padding: 6px; width: 80%;" required>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Qualification: </div>
+            <div>
+                <!-- <input type="text" style="padding: 6px; width: 80%;" required> -->
+                <select name="" style="padding: 6px;" id="">
+                    <option value="">Select Qualification</option>
+                    <option value="">B.Tech</option>
+                    <option value="">M.Tech</option>
+                </select>
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Specialization: </div>
+            <div style="padding: 6px;">
+                <input type="checkbox" style="width: 5%;" required>Computer Science <br>
+                <input type="checkbox" style="width: 5%;" required>Information Technology <br>
+                <input type="checkbox" style="width: 5%;" required>Computer Architecture <br>
+                <input type="checkbox" style="width: 5%;" required>Tele Communication
+            </div>
+        </div>
+        <div style="margin-top: 20px; display: grid; grid-template-columns: 110px 1fr;">
+            <div style="padding: 6px;">Password: </div>
+            <div>
+                <input type="password" placeholder="With 1 Number 1 Uppercase 1 Lowercase with 6 Min length" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" style="padding: 6px; width: 80%;" required>
+            </div>
+        </div>
+        <button style="margin-top: 10px; border: none; padding: 6px; background-color: green; color: white;">Register</button>
+    </form>
+</body>
+</html>
